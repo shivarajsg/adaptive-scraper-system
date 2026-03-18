@@ -1,0 +1,11 @@
+=======================================================
+  SESSION SUMMARY
+=======================================================
+  Target          : legalseva
+  Runtime         : 0.052h (186s)
+  Total iterations: 19
+  Success rate    : 100%
+  Avg health      : 1.000
+  Final mode      : NORMAL
+  Mode dist       : {'NORMAL': '100.0%', 'SLOW': '0.0%', 'PAUSE': '0.0%', 'RECOVERY': '0.0%'}
+=======================================================

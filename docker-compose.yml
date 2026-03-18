@@ -1,0 +1,44 @@
+# =============================================================================
+# docker-compose.yml
+# Run the full system with: docker-compose up
+#
+# Services:
+#   scraper   → runs main.py (scraping engine)
+#   dashboard → runs Streamlit dashboard on localhost:8501
+#
+# Volumes:
+#   data/ and logs/ are mounted so data persists between container runs.
+# =============================================================================
+
+version: "3.9"
+
+services:
+
+  scraper:
+    build: .
+    container_name: scraper_engine
+    command: >
+      python main.py
+      --target legalseva
+      --max-hours 10
+      --headless true
+      --storage sqlite
+    volumes:
+      - ./data:/app/data
+      - ./logs:/app/logs
+    environment:
+      - PYTHONUNBUFFERED=1
+    restart: on-failure
+
+  dashboard:
+    build: .
+    container_name: scraper_dashboard
+    command: streamlit run dashboard/app.py --server.port 8501 --server.address 0.0.0.0
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./data:/app/data
+      - ./logs:/app/logs
+    depends_on:
+      - scraper
+    restart: on-failure

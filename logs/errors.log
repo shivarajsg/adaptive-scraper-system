@@ -1,0 +1,3 @@
+2026-03-17 16:56:20 | ERROR    | test                 | [ERROR] context=testing error logging | error=ValueError: test error
+NoneType: None
+2026-03-18 06:40:27 | ERROR    | quality_tracker      | Failed to load sessions from DB: no such table: scrape_results

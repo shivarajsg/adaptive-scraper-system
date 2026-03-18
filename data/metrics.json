@@ -1,0 +1,24 @@
+{
+  "session_id": "2026-03-18_17-40-41",
+  "target": "legalseva",
+  "start_time": "2026-03-18T17:40:41.520699",
+  "end_time": "2026-03-18T17:43:47.533176",
+  "runtime_seconds": 186.0,
+  "runtime_hours": 0.052,
+  "total_iterations": 19,
+  "successes": 19,
+  "partials": 0,
+  "failures": 0,
+  "blocks": 0,
+  "success_rate": 1.0,
+  "avg_response_time": 5.42,
+  "avg_health_score": 1.0,
+  "final_health": 1.0,
+  "final_mode": "NORMAL",
+  "mode_distribution": {
+    "NORMAL": "100.0%",
+    "SLOW": "0.0%",
+    "PAUSE": "0.0%",
+    "RECOVERY": "0.0%"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "timestamp": "2026-03-18T17:43:47.569173",
+  "target": "legalseva",
+  "current_session": {
+    "page_title": 1.0,
+    "headings": 1.0,
+    "content": 1.0,
+    "nav_links": 1.0,
+    "service_titles": 0.737,
+    "_total_rows": 19
+  },
+  "previous_session": {
+    "page_title": 1.0,
+    "headings": 1.0,
+    "service_titles": 0.778,
+    "content": 1.0,
+    "nav_links": 1.0,
+    "_total_rows": 18
+  },
+  "drift_detected": false,
+  "drift_fields": [],
+  "threshold_used": 0.2
+}
